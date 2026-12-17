@@ -97,7 +97,3 @@ http://localhost:5173
 
 This project was developed to practise full-stack web development and understand how React, Node.js, Express.js, APIs, and MongoDB work together.
 
----
-
-**Project:** Student Management System  
-**Developer:** Akhil  
